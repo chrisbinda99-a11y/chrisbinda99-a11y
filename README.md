@@ -45,8 +45,14 @@ PS C:\Users\Tiktakticus> ping sketchy-telemetry-tracker.invalid
 
 ### Featured Open-Source Projects
 
-* **[AegisCare-Suite (AegisHorizon)](https://github.com/chrisbinda99-a11y/AegisCare-Suite)** - Zero-telemetry Windows 10/11 system & network suite (BSI/CIS privacy, Zero-RAM Browser-Shield, scientific PC-Doctor, WireGuard kill-switch & local AI DNS-Blackhole with 1-click rollback). *(MIT)*
-* **[NetMax-Pro-Android](https://github.com/chrisbinda99-a11y/NetMax-Pro-Android)** - Windows 11 network & WireGuard utility suite with companion interface. Fast packet routing with zero drama. *(MIT)*
+### Featured Open-Source Projects
+
+* **[AegisHorizon-Ultimate-System-Network-Suite](https://github.com/chrisbinda99-a11y/AegisHorizon-Ultimate-System-Network-Suite)** – Local-first Windows (x64) system & network suite built with native .NET 8 WPF & WebView2, zero telemetry, deterministic build pipeline, CycloneDX SBOM & EU-CRA/GDPR alignment.
+* **[Win11-Netmax-AI-Edition](https://github.com/chrisbinda99-a11y/Win11-Netmax-AI-Edition)** – Local Blackhole DNS with AI-assisted control for Windows 11. *(MIT)*
+* **[Win11_NetMax_WireGuard_Pro](https://github.com/chrisbinda99-a11y/Win11_NetMax_WireGuard_Pro)** – Windows 11 network & WireGuard VPN utility for clean, fast routing. *(MIT)*
+* **[NetMax-Pro-Android](https://github.com/chrisbinda99-a11y/NetMax-Pro-Android)** – Android network & WireGuard VPN utility suite with companion interface – zero telemetry, clean diagnostics & fast routing. *(MIT)*
+* **[BT-Sanitizer-Pro](https://github.com/chrisbinda99-a11y/BT-Sanitizer-Pro)** – Windows Bluetooth diagnostics, deep cleanup & security hardening tool (ghost devices, ComDB ports, audio/pairing fixes, Anti-KNOB/NIST) with dry-run & auto-backup. *(MIT)*
+* **[Aether](https://github.com/chrisbinda99-a11y/Aether)** – Browser hygiene engine featuring SWDM-v4 balance, WebGraph radar, SHA-256 rollback & MV3 export. *(MIT)*
 
 ---
 
